@@ -1,0 +1,4 @@
+[
+    { "caption": "Auto Locate: Toggle", "command": "auto_locate_toggle" },
+    { "caption": "Auto Locate: Locate Current File", "command": "auto_locate_now" }
+]

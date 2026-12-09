@@ -1,0 +1,34 @@
+[
+    {
+        "caption": "Preferences",
+        "mnemonic": "n",
+        "id": "preferences",
+        "children": [
+            {
+                "caption": "Package Settings",
+                "mnemonic": "P",
+                "id": "package-settings",
+                "children": [
+                    {
+                        "caption": "AutoLocate",
+                        "children": [
+                            {
+                                "caption": "Settings – Default",
+                                "command": "open_file",
+                                "args": { "file": "${packages}/AutoLocate/AutoLocate.sublime-settings" }
+                            },
+                            {
+                                "caption": "Settings – User",
+                                "command": "open_file",
+                                "args": { "file": "${packages}/User/AutoLocate.sublime-settings" }
+                            },
+                            { "caption": "-" },
+                            { "caption": "Toggle", "command": "auto_locate_toggle", "checkbox": true },
+                            { "caption": "Locate Current File", "command": "auto_locate_now" }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,25 @@
+// AutoLocate 默认设置
+// 如需修改，请使用 Preferences > Package Settings > AutoLocate > Settings – User，
+// 不要直接改这个文件（升级/重装时会被覆盖）。
+{
+    // 总开关。也可以用命令面板的 "Auto Locate: Toggle" 切换。
+    "enabled": true,
+
+    // 触发时执行的命令：
+    //   "reveal_in_side_bar" —— 等同命令面板里的 File: Locate，在侧边栏定位（推荐）
+    //   "open_dir"           —— 在系统文件管理器中打开并选中该文件
+    "command": "reveal_in_side_bar",
+
+    // 延迟毫秒数，等待侧边栏完成布局。切换很快或侧边栏没反应时可以调大。
+    "delay_ms": 80,
+
+    // 侧边栏隐藏时跳过（此时定位没有任何可见效果）
+    "only_when_sidebar_visible": true,
+
+    // false = 每次切换标签页都定位（默认）
+    // true  = 每个标签页只在第一次被激活时定位
+    "only_first_activation": false,
+
+    // 在 Sublime 控制台（Ctrl+`）输出调试日志
+    "debug": false
+}
